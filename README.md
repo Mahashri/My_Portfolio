@@ -96,3 +96,10 @@ This portfolio uses Bootstrap, Animate.css, AOS, Line Awesome, and third-party t
 ## License
 
 No license has been specified for this repository. Unless a license is added, the project remains copyrighted by its owner.
+
+
+---
+
+## Live Demo
+
+[Open the deployed application](https://mahashri.github.io/My_Portfolio/)
