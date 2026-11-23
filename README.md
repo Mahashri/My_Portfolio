@@ -34,7 +34,18 @@ An AI-powered goal-planning and progress-tracking application. Users can create 
 **Technology:** React, Vite, JavaScript, Python, FastAPI, MongoDB, Google Gemini API.
 
 ### Signet
-An AI-powered code analysis and recommendation system featuring AST-based Python analysis, LLM-generated code explanations, automated fix recommendations, project insights, scan comparisons, quality profiles, quality gates, scan history, and Git/SCM workflows.
+An AI-powered code intelligence, recommendation, and developer-assistance platform.
+
+- **Static code analysis:** Python Abstract Syntax Tree (AST) analysis to identify code complexity, nesting depth, coding-standard deviations, and structural patterns.
+- **Backend APIs:** FastAPI REST endpoints exposing code-analysis capabilities to the application.
+- **RAG knowledge retrieval:** Lexical retrieval and keyword matching to find relevant coding rules and code-quality context for developer queries.
+- **LLM-powered explanations:** Explanations of quality rules, violations, affected code lines, and root causes, with remediation guidance and automated fix recommendations.
+- **AI chatbot:** A dedicated assistant for project-level insights, application-wide code-quality metrics, and violation-related questions.
+- **Agentic orchestration:** LangGraph with a ReAct agent architecture for state-aware reasoning and workflow coordination, supported by multi-tool calling for code analysis, project insights, and knowledge retrieval.
+- **Platform capabilities:** Project insights, scan comparisons, quality profiles, quality gates, scan history, and Git/SCM workflows.
+- **Delivery:** Docker containerization and Jenkins CI/CD workflows for builds and deployment.
+
+**Technology:** Python, FastAPI, AST, RAG, lexical retrieval, LLMs, Generative AI, LangGraph, ReAct agents, multi-tool calling, React, REST APIs, Docker, Jenkins.
 
 ### RightCoder
 An enterprise code-quality analytics platform integrating SonarQube, CAST, and Checkmarx for code quality, security, and project-level analysis. Related work includes data-processing workflows, dashboards, an IntelliJ plugin, a web interface, and AI-powered chatbot capabilities.
